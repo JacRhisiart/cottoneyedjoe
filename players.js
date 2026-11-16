@@ -4758,4 +4758,18 @@ const PLAYERS = [
     altSpellings: { fromClub: [], toClub: [] },
     // auto-added 2026-11-12 from Wikidata (unverified)
   },
+  {
+    id: "keisuke-tsuboi",
+    name: "Keisuke Tsuboi",
+    category: "Modern Stars",
+    featuredClub: "Shonan Bellmare",
+    fromClub: "Urawa Red Diamonds",
+    toClub: "Renofa Yamaguchi FC",
+    photoUrl: null,
+    photoNeutral: false,
+    wiki: "Keisuke Tsuboi", // photo resolved at runtime from Wikipedia
+    daily: "2026-11-16", // featured as the daily challenge on this date
+    altSpellings: { fromClub: [], toClub: [] },
+    // auto-added 2026-11-16 from Wikidata (unverified)
+  },
 ];
