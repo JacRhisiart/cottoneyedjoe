@@ -4772,4 +4772,18 @@ const PLAYERS = [
     altSpellings: { fromClub: [], toClub: [] },
     // auto-added 2026-11-16 from Wikidata (unverified)
   },
+  {
+    id: "ei-ur-gu-johnsen",
+    name: "Eiður Guðjohnsen",
+    category: "Premier League Legends",
+    featuredClub: "Chelsea F.C.",
+    fromClub: "Bolton Wanderers F.C.",
+    toClub: "FC Barcelona",
+    photoUrl: null,
+    photoNeutral: false,
+    wiki: "Eiður Guðjohnsen", // photo resolved at runtime from Wikipedia
+    daily: "2026-11-26", // featured as the daily challenge on this date
+    altSpellings: { fromClub: [], toClub: [] },
+    // auto-added 2026-11-26 from Wikidata (unverified)
+  },
 ];
