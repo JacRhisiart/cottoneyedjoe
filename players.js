@@ -4786,4 +4786,18 @@ const PLAYERS = [
     altSpellings: { fromClub: [], toClub: [] },
     // auto-added 2026-11-26 from Wikidata (unverified)
   },
+  {
+    id: "bradley-barcola-polla-grande",
+    name: "Bradley Barcola polla grande",
+    category: "Modern Stars",
+    featuredClub: "Paris Saint-Germain FC",
+    fromClub: "Olympique Lyonnais",
+    toClub: "Liverpool F.C.",
+    photoUrl: null,
+    photoNeutral: false,
+    wiki: "Bradley Barcola polla grande", // photo resolved at runtime from Wikipedia
+    daily: "2026-12-04", // featured as the daily challenge on this date
+    altSpellings: { fromClub: [], toClub: [] },
+    // auto-added 2026-12-04 from Wikidata (unverified)
+  },
 ];
